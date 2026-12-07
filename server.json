@@ -1,0 +1,80 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.SpaceParrots/libredesk-mcp",
+  "title": "LibreDesk",
+  "description": "Manage LibreDesk help centers, knowledge base articles and the knowledge its AI assistants use.",
+  "websiteUrl": "https://spaceparrots.de/en/tools/libredesk-mcp",
+  "repository": {
+    "url": "https://github.com/SpaceParrots/libredesk-mcp",
+    "source": "github"
+  },
+  "version": "0.2.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@spaceparrots/libredesk-mcp",
+      "version": "0.2.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "serve"
+        }
+      ],
+      "environmentVariables": [
+        {
+          "name": "LIBREDESK_URL",
+          "description": "URL of your LibreDesk, e.g. https://helpdesk.example.com. Set it with the API key and secret, or use a stored profile instead.",
+          "format": "string",
+          "isRequired": false
+        },
+        {
+          "name": "LIBREDESK_API_KEY",
+          "description": "LibreDesk API key. Set it with LIBREDESK_URL and LIBREDESK_API_SECRET.",
+          "format": "string",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "LIBREDESK_API_SECRET",
+          "description": "LibreDesk API secret. Set it with LIBREDESK_URL and LIBREDESK_API_KEY.",
+          "format": "string",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "LIBREDESK_PROFILE",
+          "description": "Name of a profile stored with `ldesk login`, used when the three credential variables are not set.",
+          "format": "string",
+          "isRequired": false
+        },
+        {
+          "name": "LIBREDESK_TOOLSETS",
+          "description": "Comma-separated toolsets to register (knowledge, ai, workflow, support, or all). Unset means all except support.",
+          "format": "string",
+          "isRequired": false
+        },
+        {
+          "name": "LIBREDESK_MCP_PROFILES",
+          "description": "Comma-separated stored profiles a tool call may pick with its profile argument.",
+          "format": "string",
+          "isRequired": false
+        },
+        {
+          "name": "LIBREDESK_SYNC_ROOT",
+          "description": "Folder the articles sync action may read from. Defaults to the server's working directory.",
+          "format": "filepath",
+          "isRequired": false
+        },
+        {
+          "name": "LIBREDESK_CONFIG_DIR",
+          "description": "Directory holding the profile config. Defaults to ~/.libredesk-mcp.",
+          "format": "filepath",
+          "isRequired": false
+        }
+      ]
+    }
+  ]
+}
