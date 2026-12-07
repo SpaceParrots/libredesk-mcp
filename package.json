@@ -1,6 +1,7 @@
 {
   "name": "@spaceparrots/libredesk-mcp",
   "version": "0.2.0",
+  "mcpName": "io.github.SpaceParrots/libredesk-mcp",
   "description": "CLI tool and MCP server for the LibreDesk helpdesk API",
   "type": "module",
   "main": "dist/index.js",
@@ -41,7 +42,7 @@
     "type": "git",
     "url": "git+https://github.com/SpaceParrots/libredesk-mcp.git"
   },
-  "homepage": "https://github.com/SpaceParrots/libredesk-mcp#readme",
+  "homepage": "https://spaceparrots.de/en/tools/libredesk-mcp",
   "bugs": {
     "url": "https://github.com/SpaceParrots/libredesk-mcp/issues"
   },

@@ -9,6 +9,8 @@ The package ships two things:
 - **`ldesk`**, a command line tool for help centers, articles and the knowledge LibreDesk's AI assistants answer from.
 - **An MCP server**, so Claude and other MCP clients can do the same work for you: draft articles, review FAQ suggestions, or check why an article is not used by your AI assistant.
 
+Built and maintained by [SpaceParrots](https://spaceparrots.de/en/tools/libredesk-mcp).
+
 ## What you can do
 
 - Write and edit help center articles in **markdown**. LibreDesk stores HTML; `ldesk` converts in both directions.
