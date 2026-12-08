@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/SpaceParrots/libredesk-mcp/compare/v0.2.0...v0.2.1) (2026-12-08)
+
+
+### Miscellaneous Chores
+
+* release 0.2.1 ([#26](https://github.com/SpaceParrots/libredesk-mcp/issues/26)) ([e524fae](https://github.com/SpaceParrots/libredesk-mcp/commit/e524fae26d63c959790fac6bfdac0efa26663851))
+
 ## [0.2.0](https://github.com/SpaceParrots/libredesk-mcp/compare/v0.1.0...v0.2.0) (2026-11-03)
 
 
